@@ -7,7 +7,7 @@
 - **Single subject/session context:** Results from this recording do not establish generalization across animals, sessions, or recording hardware.
 - **Independent test size:** The held-out test comprises 15 trials. Trial-level results should be shown to make variability visible.
 
-## Future directions
+# Future directions
 
 1. Evaluate generalization across additional sessions and subjects.
 2. Compare temporal neural features and alternative decoding architectures.
