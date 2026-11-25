@@ -3,8 +3,8 @@
 The functions in this module preserve the preprocessing logic used in the
 NeuroLoop research notebook:
 - 50 ms trial-local spike-count and hand-velocity bins
-- six-bin (300 ms) causal neural-history features
-- trial-level fitting, validation, and independent-test partitions
+- Six-bin (300 ms) causal neural-history features
+- Trial-level fitting, validation, and independent-test partitions
 """
 
 from pathlib import Path
