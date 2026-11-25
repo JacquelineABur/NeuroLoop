@@ -1,0 +1,22 @@
+{
+    "dataset": "DANDI:000140",
+    "recording": "Jenkins center-out reaching",
+    "split": "independent_test",
+    "test_trials": 15,
+    "test_samples": 760,
+    "selected_ridge_alpha": 300,
+    "movement_probability_threshold": 0.5,
+    "movement_speed_threshold_m_s": 0.02,
+    "movement_accuracy": 0.9513157894736842,
+    "movement_precision": 0.8311688311688312,
+    "movement_recall": 0.920863309352518,
+    "movement_f1": 0.8737201365187713,
+    "gated_velocity_mae_m_s": 0.03596397116780281,
+    "gated_velocity_rmse_m_s": 0.0993019624257703,
+    "zero_velocity_baseline_mae_m_s": 0.050771694630384445,
+    "zero_velocity_baseline_rmse_m_s": 0.15322231392369343,
+    "mae_improvement_pct": 29.165312622281302,
+    "rmse_improvement_pct": 35.19092625423743,
+    "moving_only_mae_m_s": 0.17447064816951752,
+    "stationary_only_mae_m_s": 0.004961668513715267
+}
