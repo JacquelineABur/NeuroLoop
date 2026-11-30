@@ -1,0 +1,20 @@
+# Core scientific computing and machine learning
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Neuroscience and HDF5 data formats
+h5py
+pynwb
+hdmf
+edfio
+
+# Notebook environment and testing
+jupyter
+ipykernel
+pytest
