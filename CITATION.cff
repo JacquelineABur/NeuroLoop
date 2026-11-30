@@ -1,1 +1,21 @@
-
+cff-version: 1.2.0
+message: "If you use NeuroLoop, please cite this software."
+type: software
+title: "NeuroLoop: Neural Decoding and Movement-Gated Cursor Replay"
+authors:
+  - family-names: Bursalyan
+    given-names: Jacqueline
+version: 0.1.0
+date-released: 2026-11-29
+license: MIT
+abstract: >
+  NeuroLoop is an offline neural decoding project that uses motor cortex
+  activity to predict hand movement during a center-out reaching task.
+  The project implements neural preprocessing, movement classification,
+  velocity decoding, and movement-gated cursor trajectory reconstruction.
+keywords:
+  - neuroscience
+  - neural decoding
+  - brain-computer interface
+  - computational neuroscience
+  - machine learning
