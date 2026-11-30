@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuroloop"
+version = "0.1.0"
+description = "An offline neural decoding pipeline for predicting movement from motor cortex activity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT" # Or whichever license text matches your LICENSE file
+authors = [
+    { name = "Jacqueline Bursalyan" }
+]
+keywords = [
+    "neuroscience",
+    "brain-computer-interface",
+    "neural-decoding",
+    "machine-learning",
+    "computational-neuroscience"
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "h5py",
+    "pynwb"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "jupyter",
+    "ipykernel"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
